@@ -1,0 +1,38 @@
+{
+  "class_name": "Introduction to Programming",
+  "room_number": "B204",
+  "instructor": "Ms. Carter",
+  "number_of_students": 24,
+  "teams": [
+    {
+      "team_name": "Code Crushers",
+      "members": [
+        "Emma",
+        "Liam",
+        "Noah"
+      ],
+      "project_idea": "Homework Planner App",
+      "needs_help": false
+    },
+    {
+      "team_name": "Debug Squad",
+      "members": [
+        "Sophia",
+        "Mia",
+        "Ethan"
+      ],
+      "project_idea": "Weather Dashboard",
+      "needs_help": true
+    },
+    {
+      "team_name": "Byte Builders",
+      "members": [
+        "Olivia",
+        "Lucas",
+        "Ava"
+      ],
+      "project_idea": "School Library Tracker",
+      "needs_help": false
+    }
+  ]
+}

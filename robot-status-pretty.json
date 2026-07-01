@@ -1,0 +1,26 @@
+{
+  "robot_id": "RX-2048",
+  "battery_percentage": 87,
+  "online_status": true,
+  "current_location": {
+    "building": "Warehouse A",
+    "zone": "Loading Dock",
+    "coordinates": {
+      "x": 12.5,
+      "y": 8.2,
+      "z": 0
+    }
+  },
+  "sensor_readings": {
+    "temperature_c": 24.3,
+    "humidity_percent": 41,
+    "obstacle_detected": false,
+    "lidar_distance_m": 3.8
+  },
+  "active_tasks": [
+    "Inspect inventory",
+    "Deliver package to Station 4",
+    "Return to charging dock"
+  ],
+  "last_command_received": "Resume patrol"
+}
